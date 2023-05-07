@@ -88,6 +88,8 @@ Make game more various
    - [ ] Bombs (boom after specified number of turns, kill all units in the radius) 3h
    - [ ] Add diplomacy 2h
    - [ ] Make illusions of towers or units 2h
+   - [ ] Catapult tower 1h
+   - [ ] Engineer units - able to stop towers producing 1h
 
 Make game much more interesting and complex
 
