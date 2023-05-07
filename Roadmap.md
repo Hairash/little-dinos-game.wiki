@@ -2,21 +2,21 @@ Idea - try to create simple turn-based strategy game on Vue3 using ChatGPT.
 
 Stages:
 1. Proof of concept 9h
-   - [ ] Try to create Vue3 board using ChatGPT 2h
-   - [ ] Add terrain 1h
-   - [ ] Generate game field 1h
-   - [ ] Add units and process clicks - move units 2h
-   - [ ] Add wave algorithm to check moves 2h
-   - [ ] Make images for units, mountains and towers 1h
+   - [x] Try to create Vue3 board using ChatGPT 2h
+   - [x] Add terrain 1h
+   - [x] Generate game field 1h
+   - [x] Add units and process clicks - move units 2h
+   - [x] Add wave algorithm to check moves 2h
+   - [x] Make images for units, mountains and towers 1h
 
 2. Adopt for comfortable playing 15h (22h)
-   - [ ] Add status bar 1h
-   - [ ] Highlight available moves 1h
-   - [ ] Add label between turns 1h
-   - [ ] Add fog of war 2h
-   - [ ] Adopt UI for mobile device 3h
-   - [ ] Fix algorithms to enable playing on the large field (50x50) 2h
-   - [ ] Add primitive computer AI 5h
+   - [x] Add status bar 1h
+   - [x] Highlight available moves 1h
+   - [x] Add label between turns 1h
+   - [x] Add fog of war 2h
+   - [x] Adopt UI for mobile device 3h
+   - [x] Fix algorithms to enable playing on the large field (50x50) 2h
+   - [x] Add primitive computer AI 5h
    - [ ] (Add more players) 1h
    - [ ] (Improve AI) 5h
    - [ ] (Store current progress in browser local storage) 1h
