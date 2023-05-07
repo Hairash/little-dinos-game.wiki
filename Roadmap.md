@@ -1,63 +1,63 @@
 Idea - try to create simple turn-based strategy game on Vue3 using ChatGPT.
 
 Stages:
-1. Proof of concept
-   - [ ] Try to create Vue3 board using ChatGPT
-   - [ ] Add terrain
-   - [ ] Generate game field
-   - [ ] Add units and process clicks - move units
-   - [ ] Add wave algorithm to check moves
-   - [ ] Make images for units, mountains and towers
+1. Proof of concept 9h
+   - [ ] Try to create Vue3 board using ChatGPT 2h
+   - [ ] Add terrain 1h
+   - [ ] Generate game field 1h
+   - [ ] Add units and process clicks - move units 2h
+   - [ ] Add wave algorithm to check moves 2h
+   - [ ] Make images for units, mountains and towers 1h
 
-2. Adopt for comfortable playing
-   - [ ] Add status bar
-   - [ ] Highlight available moves
-   - [ ] Add label between turns
-   - [ ] Add fog of war
-   - [ ] Adopt UI for mobile device
-   - [ ] Fix algorithms to enable playing on the large field (50x50)
-   - [ ] Add primitive computer AI
-   - [ ] (Add more players)
-   - [ ] (Improve AI)
-   - [ ] (Store current progress in browser local storage)
+2. Adopt for comfortable playing 15h (22h)
+   - [ ] Add status bar 1h
+   - [ ] Highlight available moves 1h
+   - [ ] Add label between turns 1h
+   - [ ] Add fog of war 2h
+   - [ ] Adopt UI for mobile device 3h
+   - [ ] Fix algorithms to enable playing on the large field (50x50) 2h
+   - [ ] Add primitive computer AI 5h
+   - [ ] (Add more players) 1h
+   - [ ] (Improve AI) 5h
+   - [ ] (Store current progress in browser local storage) 1h
 
-3. Make multiplayer
-   - [ ] Create schema of client-server interaction
-   - [ ] Make server part on Python - process requests
-   - [ ] Rewrite front - send requests to backend
-   - [ ] Rewrite methods from JS to Python
-   - [ ] Make game rooms
+3. Make multiplayer 8h (11h)
+   - [ ] Create schema of client-server interaction 1h
+   - [ ] Make server part on Python - process requests 3h
+   - [ ] Rewrite front - send requests to backend 1h
+   - [ ] Rewrite methods from JS to Python 3h
+   - [ ] (Make game rooms) 3h
 
-4. Beautify game
-   - [ ] Create nice images for game
-   - [ ] Make convenient UI
-   - [ ] Add animation
-   - [ ] Show enemies moves
-   - [ ] Add scaling
-   - [ ] Scroll the screen to the current unit
+4. Beautify game 20h
+   - [ ] Create nice images for game 3h
+   - [ ] Make convenient UI 5h
+   - [ ] Add animation 3h
+   - [ ] Show enemies moves 3h
+   - [ ] Add scaling 5h
+   - [ ] Scroll the screen to the current unit 1h
 
-5. Infrastructure improvements
-   - [ ] Improve level generation algorithm - make the level linked
-   - [ ] Enable to save levels
-   - [ ] Create level editor
+5. Infrastructure improvements 11h
+   - [ ] Improve level generation algorithm - make the level linked 4h
+   - [ ] Enable to save levels 2h
+   - [ ] Create level editor 5h
 
-6. Add more complicated rules and ability to setup them
-   - [ ] Undo move
-   - [ ] Don't allow units to move out of visible zone
-   - [ ] Limit of number of units
-   - [ ] Unit's radius inversely proportional to it's speed
-   - [ ] Let the units die after number of turns (life limit)
-   - [ ] Make the life limit inversely proportional to unit's speed
-   - [ ] Let the units evolve (speed increasing each turn, after 10 - 1 or death)
-   - [ ] Each tower produces specified type of units
-   - [ ] Towers evolve - each turn increase the type of units they produce
-   - [ ] All the towers produce the same units (each time different - like astrologists declared)
+6. Add more complicated rules and ability to setup them 10h
+   - [ ] Undo move 1h
+   - [ ] Don't allow units to move out of visible zone 1h
+   - [ ] Limit of number of units 1h
+   - [ ] Unit's radius inversely proportional to it's speed 1h
+   - [ ] Let the units die after number of turns (life limit) 1h
+   - [ ] Make the life limit inversely proportional to unit's speed 1h
+   - [ ] Let the units evolve (speed increasing each turn, after 10 - 1 or death) 1h
+   - [ ] Each tower produces specified type of units 1h
+   - [ ] Towers evolve - each turn increase the type of units they produce 1h
+   - [ ] All the towers produce the same units (each time different - like astrologists declared) 1h
 
-7. Add game elements
-   - [ ] Portals
-   - [ ] Towers producing win points
-   - [ ] Observation towers
-   - [ ] Towers or units with ability to create mountains (or different type of blocks)
-   - [ ] Towers or units with ability to destroy mountains (or different type of blocks)
-   - [ ] Units that may pull blocks
-   - [ ] Bombs (boom after specified number of turns, kill all units in the radius)
+7. Add game elements 17h
+   - [ ] Portals 2h
+   - [ ] Towers producing win points 1h
+   - [ ] Observation towers 2h
+   - [ ] Towers or units with ability to create mountains (or different type of blocks) 3h
+   - [ ] Towers or units with ability to destroy mountains (or different type of blocks) 3h
+   - [ ] Units that may pull blocks 3h
+   - [ ] Bombs (boom after specified number of turns, kill all units in the radius) 3h
