@@ -9,8 +9,8 @@ Stages:
    - [x] Add wave algorithm to check moves 2h
    - [x] Make images for units, mountains and towers 1h
 
----
 Able to test and be sure that it is interesting to play
+
 ---
 
 2. Adopt for comfortable playing 15h (22h)
@@ -25,8 +25,8 @@ Able to test and be sure that it is interesting to play
    - [ ] (Improve AI) 5h
    - [ ] (Store current progress in browser local storage) 1h
 
----
 Able to play yourself or with friends offline and enjoy
+
 ---
 
 3. Make multiplayer 8h (11h)
@@ -36,8 +36,8 @@ Able to play yourself or with friends offline and enjoy
    - [ ] Rewrite methods from JS to Python 3h
    - [ ] (Make game rooms) 3h
 
----
 Write about the game. Let the friends play it.
+
 ---
 
 4. Beautify game 20h
@@ -48,8 +48,8 @@ Write about the game. Let the friends play it.
    - [ ] Add scaling 5h
    - [ ] Scroll the screen to the current unit 1h
 
----
 Enjoy the visual part of game
+
 ---
 
 5. Infrastructure improvements 11h
@@ -57,8 +57,8 @@ Enjoy the visual part of game
    - [ ] Enable to save levels 2h
    - [ ] Create level editor 5h
 
----
 Able to make your own levels and share levels with friends
+
 ---
 
 6. Add more complicated rules and ability to setup them 10h
@@ -73,8 +73,8 @@ Able to make your own levels and share levels with friends
    - [ ] Towers evolve - each turn increase the type of units they produce 1h
    - [ ] All the towers produce the same units (each time different - like astrologists declared) 1h
 
----
 Make game more various
+
 ---
 
 7. Add game elements 19h
@@ -87,8 +87,8 @@ Make game more various
    - [ ] Bombs (boom after specified number of turns, kill all units in the radius) 3h
    - [ ] Add diplomacy 2h
 
----
 Make game much more interesting and complex
+
 ---
 
 8. Change game's concept ???
@@ -101,6 +101,6 @@ Make game much more interesting and complex
    - [ ] Make completely different units (warrior, observer, worker, bomber, mage, profit maker)
    - [ ] Units attack with the guns (shots in the direction)
 
----
 Change game the way you want
+
 ---
