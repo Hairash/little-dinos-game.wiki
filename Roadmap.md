@@ -87,6 +87,7 @@ Make game more various
    - [ ] Units that may pull blocks 3h
    - [ ] Bombs (boom after specified number of turns, kill all units in the radius) 3h
    - [ ] Add diplomacy 2h
+   - [ ] Make illusions of towers or units 2h
 
 Make game much more interesting and complex
 
