@@ -61,7 +61,7 @@ Able to make your own levels and share levels with friends
 
 ---
 
-6. Add more complicated rules and ability to setup them 10h
+6. Add more complicated rules and ability to setup them 11h
    - [ ] Undo move 1h
    - [ ] Don't allow units to move out of visible zone 1h
    - [ ] Limit of number of units 1h
@@ -72,6 +72,7 @@ Able to make your own levels and share levels with friends
    - [ ] Each tower produces specified type of units 1h
    - [ ] Towers evolve - each turn increase the type of units they produce 1h
    - [ ] All the towers produce the same units (each time different - like astrologists declared) 1h
+   - [ ] Add NPC units (may be guards with 0 MP) 1h
 
 Make game more various
 
