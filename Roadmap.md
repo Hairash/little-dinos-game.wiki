@@ -104,6 +104,7 @@ Make game much more interesting and complex
    - [ ] Add a spell book
    - [ ] Make completely different units (warrior, observer, worker, bomber, mage, profit maker)
    - [ ] Units attack with the guns (shots in the direction)
+   - [ ] Add resources, player may decide what to produce each turn
 
 Change game the way you want
 
