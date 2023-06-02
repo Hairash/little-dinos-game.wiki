@@ -21,9 +21,9 @@ Able to test and be sure that it is interesting to play
    - [x] Adopt UI for mobile device 3h
    - [x] Fix algorithms to enable playing on the large field (50x50) 2h
    - [x] Add primitive computer AI 5h
-   - [ ] (Add more players) 1h
+   - [x] (Add more players) 1h
    - [ ] (Improve AI) 5h
-   - [ ] (Store current progress in browser local storage) 1h
+   - [x] (Store current progress in browser local storage) 1h
 
 Able to play yourself or with friends offline and enjoy
 
